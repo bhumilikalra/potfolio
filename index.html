@@ -920,7 +920,7 @@ dialog:has(#rally:not([hidden])){--lime:#c5f82a;--ice:#87ceff;--rule:#353941;--s
 .story .choicesStory dt{font:600 16px/1.45 system-ui;color:#583869}
 .story .choicesStory dd{margin:0;font:400 16px/1.55 system-ui;color:var(--ink)}
 @media(max-width:640px){.story .choicesStory>div{grid-template-columns:1fr;gap:5px;padding:15px 0}}
-</style><style>dialog:has(.story article#rally:not([hidden])){width:min(1960px,98vw);max-width:98vw;max-height:96dvh}.story:has(#rally:not([hidden])){padding:22px clamp(8px,1.8vw,34px) 38px}#rally .notes,#rally .storyLead{max-width:760px}#rally .notes{margin:auto}#rally .storyLead{margin-bottom:0}</style></head><body id="top">
+</style><style>dialog:has(.story article#rally:not([hidden])){width:min(1960px,98vw);max-width:98vw;max-height:96dvh}.story:has(#rally:not([hidden])){padding:22px clamp(8px,1.8vw,34px) 38px}#rally .notes,#rally .storyLead{max-width:760px}#rally .notes{margin:auto}#rally .storyLead{margin-bottom:0}</style><style>dialog:has(#playlens:not([hidden])){width:min(1510px,97vw);max-width:97vw}#playlens .notes a{text-decoration:underline;overflow-wrap:anywhere}</style></head><body id="top">
 <a class="skiplink" href="#wall">Skip to projects</a><header>
 <a class="brand" href="#top"><span class="flower" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i></span>Bhumili Kalra</a>
 <nav aria-label="About and contact"><button data-open="about">About me</button><a class="linkedin" href="https://www.linkedin.com/in/bhumilikalra" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="pdf" href="/Resume.pdf" download="Bhumili-Kalra-Resume.pdf" aria-label="Download résumé (PDF)">Résumé ↓</a></nav>
@@ -1068,30 +1068,16 @@ dialog:has(#rally:not([hidden])){--lime:#c5f82a;--ice:#87ceff;--rule:#353941;--s
 <article id="playlens" hidden><span class="kicker">Independent prototype · Sports video search</span>
 <h2>PlayLens</h2><small>Interactive demo designed with help from Codex.</small>
 <div class="storyLead"><strong>Two shots missed from the same corner. You can replay only one.</strong> The producer wants viewers to see how the defence forced a miss. Both plays match the search. A close view shows the defender’s pressure. A wider one shows how the team closed the space. Which story would you put on air?</div>
-<div class="lens" id="guided">
-<div class="opBar"><strong>◉ PlayLens</strong><span>REPLAY &nbsp; / &nbsp; GAME 04</span><b id="opStatus"></b></div>
-<div id="gstep" tabindex="-1"></div>
-</div>
-<div class="demoNote">Fictional data and illustrated plays. This independent demo uses simulated AI and contains no Evertz product screens or footage.</div><h3>Why leave the last choice to the editor?</h3>
-<p>Two misses can look identical in a game log. Even if I knew which shot was a few inches closer to the corner, that wouldn’t tell me which replay makes the defense easier to understand.</p>
-<p>I gave the search a narrow job. It checks team, outcome, quarter and time. The operator sees two illustrated camera views and decides what the audience should notice. Either angle can work. If the brief is still unclear, the operator can hold both without committing to a pick.</p>
-<p>I kept the producer’s words on screen and gave each play a permanent event number. Sorting the log changes the order, but event 11 stays event 11 from preview to confirmation. If the search misunderstood the request, the editor can compare it with the shortlist and change the filters below.</p>
-<details id="advanced"><summary>Explore the full search and edit filters</summary>
-<p>Try “Tide misses in Q4” or select “No matches” to see how to recover without starting over. Q4 means the final quarter. The clock counts down to zero.</p><div class="lens">
-<div class="plhead"><strong>◉ PlayLens</strong><span>TIDE / EMBER &nbsp; · &nbsp; GAME 04</span></div>
-<form id="plform"><label for="plq">Search the game</label><div class="plask"><input id="plq" autocomplete="off" value="Missed shots in the last five minutes"><button>Search</button></div></form>
-<div class="plrow" id="plideas"><button>Late misses</button><button>No matches</button><button>Ambiguous search</button><button>All plays</button></div>
-<div class="plai"><b>✧ Simulated AI</b> <span id="plnote"></span></div>
-<div class="plrow" id="plfilters"></div>
-<div class="plrow"><button id="plsave">＋ Save filters</button><span id="plsaved"></span></div>
-<div class="dlTime"></div><div class="plgrid"><div><div id="plcount" role="status"></div><div id="pllist"></div></div><div id="plview"></div></div>
-</div>
-<h3>Why the clock needs a second look</h3>
-<p>A shot at 01:42 looks like a late shot in every quarter. Only one quarter ends the game in this example. I split “last five minutes” into two visible choices, <b>Q4</b> and <b>05:00 or less</b>. Change the quarter and you can compare the same stretch of another period.</p>
-<h3>What I’d change about a search box alone</h3>
-<p>A list of plausible clips can hide a bad assumption. I’d rather show the interpretation above the results and the evidence beside each shot. Try “big moments”. The system doesn’t know what counts as big, so it asks for a more specific choice.</p>
-<p>When there’s no match, removing every filter loses the editor’s work. PlayLens checks what would happen if you relaxed just one condition and shows the count before you choose. It never widens the search on its own.</p>
-</details><div class="pointOfView"><h3>A useful result can be a pair</h3><p>Change the brief from “show the defender” to “show the whole defence.” The same two clips are still relevant, but the better pick can change. That’s why I kept both in view and gave the editor a way to hold the decision.</p></div><details class="checkIdea"><summary>How I’d test it</summary><p>I’d ask editors to make two cuts, one about the shooter and one about team defense. Can they explain what each angle leaves out? I’d also check whether they know they can hold both when the producer hasn’t decided on a story.</p></details></article>
+<a class="jump" href="playlens/" target="_blank" rel="noopener">Open full workspace ↗</a>
+<iframe id="plWorkspace" title="PlayLens replay search and camera comparison" style="display:block;width:100%;height:clamp(535px,80dvh,880px);border:1px solid #d8dee9;box-sizing:border-box;border-radius:12px;margin:12px 0 18px"></iframe>
+<small>Independent concept. The camera views use sample stills. Voice input and AI suggestions are simulated.</small>
+<section class="notes" aria-labelledby="plStudy"><h3 id="plStudy">Research</h3>
+<p><b>Why can’t one camera tell the whole story?</b> I looked at how basketball games are filmed. FIBA’s venue guide places the main cameras high near midcourt and leaves space for handheld cameras behind each basket. Its replay manual shows how the same game looks in wide shots and close-ups.</p>
+<p>Imagine watching a player miss from the corner. Up close, you can see a defender’s hand near the ball. Pull back and you can see a second defender blocking the path to the basket. Both views help explain the miss.</p>
+<p>That’s why I paired each camera number with a spot on the court. The map is an example setup. You can switch angles without losing the play you found.</p>
+<p><a href="https://www.venueguide.fiba.basketball/vanue-design" target="_blank" rel="noopener">FIBA Venue Guide ↗</a> · <a href="https://www.fpb.pt/wp-content/uploads/2025/05/FIBA_IRS_Manual_Feb2025_v9_0__.pdf#page=11" target="_blank" rel="noopener">FIBA Instant Replay System Manual, §2.2 ↗</a></p></section>
+<div class="pointOfView"><h3>What I left to the operator</h3><p>Search can narrow the list by team, time and shot location. The producer’s question determines which view matters. I kept both results visible during comparison and added “Hold for later” for the moment when the brief is still changing.</p></div>
+<details class="checkIdea"><summary>How I’d test it</summary><p>I’d ask operators to find a miss, show the individual defender, then switch to the team defence. I’d watch for lost selections, repeated searches and whether they can explain what each angle leaves out.</p></details></article>
 <article id="president" hidden><span class="kicker">Summer 2026 · University of Niagara Falls Canada</span><h2>President’s Academic Distinction List</h2><p>I earned a place on the President’s Academic Distinction List and received an academic performance scholarship during my master’s in Digital Media and Global Communications.</p></article>
 <article id="googleux" hidden><span class="kicker">Google via Coursera · November 2026</span><h2>Google UX Design coursework</h2><p>I completed seven courses covering the design process from early research to high-fidelity prototypes.</p><ol class="courseList"><li>Foundations of User Experience (UX) Design</li><li>Start the UX Design Process: Empathize, Define, and Ideate</li><li>Build Wireframes and Low-Fidelity Prototypes</li><li>Conduct UX Research and Test Early Concepts</li><li>Create High-Fidelity Designs and Prototypes in Figma</li><li>Build Dynamic User Interfaces (UI) for Websites</li><li>Design a User Experience for Social Good &amp; Prepare for Jobs</li></ol></article><article id="matesocial" hidden><span class="kicker">MoveMate · Published social carousels</span><h2>MoveMate Social</h2>
 <div class="storyLead"><strong>The wardrobe is perfect. It won’t fit in the car.</strong> That’s the moment these two MoveMate carousels pick up. One follows Ana from a Marketplace find to her front door. The other follows the furniture. Watch how the road carries the story across each cut.</div>
@@ -1454,137 +1440,14 @@ if(startAt && all('article').some(a=>a.id===startAt))openStory(startAt);
 </script>
 <script>
 (()=>{
-const $=s=>document.querySelector('#playlens '+s),mk=(tag,parent,txt)=>{let el=document.createElement(tag);el.textContent=txt;parent.append(el);return el};
-const filters=['Outcome','Team','Quarter','Clock'],choices=[['Any shot','Missed','Made'],['Both teams','Tide','Ember'],['Any quarter','Q1','Q2','Q3','Q4'],['Any time','≤ 05:00','≤ 02:00','≤ 01:00']];
-const data=[[1,'07:06',1,2,1],[1,'01:42',2,1,3],[2,'06:15',2,2,4],[2,'04:05',1,1,0],[3,'05:00',2,1,2],[3,'02:40',1,2,3],[4,'07:15',1,1,2],[4,'05:00',2,1,1],[4,'03:22',1,2,2],[4,'02:51',1,1,4],[4,'01:42',1,1,0],[4,'00:18',2,2,3]];
-let f=[1,0,4,1],saved=[],active;
-const q=$('#plq'),note=$('#plnote'),list=$('#pllist'),view=$('#plview');
-const describe=a=>a.map((x,i)=>choices[i][x]).join(' · ');
-const hits=a=>data.filter(([period,time,team,out])=>(!a[0]||out===a[0])&&(!a[1]||team===a[1])&&(!a[2]||period===a[2])&&time<=['99:99','05:00','02:00','01:00'][a[3]]);
-const selects=filters.map((name,i)=>{
-let l=mk('label',$('#plfilters'),name),s=mk('select',l,'');choices[i].forEach(t=>s.add(new Option(t)));s.onchange=()=>{f[i]=s.selectedIndex;manual()};return s});
-function manual(){q.value='';note.textContent='Using your filters. Pick “Any” or “Both” to remove a condition.';render()}
-function diagram(row){
-let [p,t,team,out,spot]=row;
-let [x,y,zone]=[[23,42,'Left corner'],[252,135,'Right wing'],[153,173,'Top of the arc'],[279,44,'Right corner'],[28,30,'Left corner']][spot];
-let name=choices[1][team],result=choices[0][out];
-return '<svg viewBox="0 0 300 196" role="img" aria-label="'+result+' shot from '+zone+'"><rect width="300" height="196" fill="#103d46"/><g stroke="#79aaa9" stroke-width="1.4" fill="none"><path d="M7 9H293V190H7Z M37 9V58A118 109 0 0 0 263 58V9 M103 9V100H197V9 M130 25H170"/><circle cx="150" cy="100" r="34"/><circle cx="150" cy="35" r="8" stroke="#ffb55e" stroke-width="3"/></g><path d="M'+x+' '+y+' Q145 '+(y+18)+' '+(out===1?167:150)+' 35" fill="none" stroke="#ffdb86" stroke-width="3" stroke-dasharray="5 5"/><circle cx="'+x+'" cy="'+y+'" r="11" fill="#ff8650" stroke="#fff" stroke-width="3"/></svg>'}
-function shot(row){
-let [p,t,team,out,spot]=row;
-let [x,y,zone]=[[23,42,'Left corner'],[252,135,'Right wing'],[153,173,'Top of the arc'],[279,44,'Right corner'],[28,30,'Left corner']][spot];
-let name=choices[1][team],result=choices[0][out];
-view.innerHTML='<b>'+name+' · Q'+p+' · '+t+'</b>'+diagram(row)+'<strong>'+zone+' · '+result.toLowerCase()+'</strong><details><summary>Why this match?</summary></details>';
-view.querySelector('svg').outerHTML=court(row);const d=view.querySelector('details');
-[ result+' shot',name,'Quarter '+p,t+' left'].forEach((v,i)=>mk('div',d,v+(f[i]?' ✓ '+choices[i][f[i]]:' · unrestricted')));
-if(shortlist.includes(row))mk('b',d,'Matches the game log. Camera choice needs operator review.');
-}
-function render(){
-selects.forEach((s,i)=>s.selectedIndex=f[i]);list.replaceChildren();view.replaceChildren();let rows=hits(f);
-const rail=$('.dlTime');rail.replaceChildren();rail.hidden=!rows.length;
-if(rows.length)mk('strong',rail,'Jump to a matching play · Time left in each quarter');
-$('#plcount').textContent=rows.length+' of '+data.length+' plays · Game order';
-if(!rows.length){
-mk('strong',list,'No exact matches');mk('div',list,'Try removing one filter. The others stay in place.');
-f.forEach((x,i)=>{let a=f.slice();a[i]=0;let n=hits(a).length;if(x&&n)mk('button',list,'Remove '+choices[i][x]+' → '+n+(n===1?' play':' plays')).onclick=()=>{f=a;manual();selects[i].focus()}});
-if(!list.querySelector('button'))mk('button',list,'Show all plays').onclick=()=>{f=[0,0,0,0];manual();selects[0].focus()};
-return}
-active=rows.includes(active)?active:rows[0];
-rows.forEach(row=>{
-const [p,t,team,out]=row,b=mk('button',list,'Q'+p+'  '+t+'   ·   '+choices[1][team]+'   ·   '+choices[0][out]);b.setAttribute('aria-pressed',row===active);
-const stamp=mk('button',rail,'Q'+p+' '+t);stamp.setAttribute('aria-pressed',row===active);stamp.onclick=()=>{pick();b.focus()};
-function pick(){active=row;rail.querySelectorAll('button').forEach(el=>el.setAttribute('aria-pressed',el===stamp));Array.from(list.children).forEach(x=>x.setAttribute('aria-pressed',x===b));shot(row)}
-b.onclick=()=>{pick();if(view.getBoundingClientRect().top>b.getBoundingClientRect().bottom)view.scrollIntoView({block:'nearest'})};b.onfocus=pick;
-b.onpointerenter=e=>{if(e.pointerType==='mouse')shot(row)};b.onpointerleave=()=>shot(active)
-});shot(active)
-}
-function search(){
-let str=q.value.toLowerCase().trim().replace(/(last|final) minute\b/,'$1 one minute').replace(/[?.,]/g,'').replace(/\s+/g,' '),late=str.match(/(?:last|final) (five|5|two|2|one|1) minutes?/),period=str.match(/q([1-4])/);
-let rest=str.replace(/(?:last|final) (five|5|two|2|one|1) minutes?/,'').replace(/\b(show|find|me|all|the|in|during|from|by|for|tide|ember|missed|misses|made|shots?|q[1-4]|plays?)\b/g,'').trim();
-if(rest||!/(missed|misses|made|shots?|plays?|tide|ember|q[1-4])/.test(str)&&!late||str.includes('tide')&&str.includes('ember')||str.includes('made')&&str.includes('miss')||(str.match(/q[1-4]/g)||[]).length>1){note.textContent='I can’t interpret that reliably. Results unchanged. Try “Tide misses in Q4” or choose filters below.';return}
-f=[str.includes('miss')?1:str.includes('made')?2:0,str.includes('tide')?1:str.includes('ember')?2:0,period?+period[1]:late?4:0,late?({five:1,5:1,two:2,2:2,one:3,1:3})[late[1]]:0];
-note.textContent=late?'Using Q'+f[2]+' with '+choices[3][f[3]]+' remaining, including the boundary. Check or edit below.':'Check the interpreted filters below.';
-active=null;render()
-}
-$('#plform').onsubmit=e=>{e.preventDefault();search()};
-Array.from($('#plideas').children).forEach((b,i)=>b.onclick=()=>{q.value=[q.defaultValue,'Missed shots in the last minute','Big moments','All plays'][i];search()});
-$('#plsave').onclick=()=>{
-if(saved.includes(describe(f))){note.textContent='These filters are already saved for this visit.';return}
-const a=f.slice();saved.push(describe(a));let b=mk('button',$('#plsaved'),'↻ '+describe(a));b.onclick=()=>{f=a.slice();manual();note.textContent='Restored your saved filters.'};note.textContent='Saved for this visit. Select the saved search to restore it.'
-};
-const gs=$('#gstep'),shortlist=hits([1,1,4,1]);
-let rev=true, currentPlay=data[11];
-const idx=r=>String(data.indexOf(r)+1).padStart(2,'0');
-function court(r){
-let [x,y]=[[23,42],[252,135],[153,173],[279,44],[28,30]][r[4]];
-let wood=Array.from({length:24},(_,i)=>'<path stroke="'+['#b67845','#d49b64','#c78a50','#dfac75'][i%4]+'" stroke-width="12.7" d="M'+(i*12.5+6.25)+' 0v196"/>').join('');
-return diagram(r).replace('<g stroke="#79aaa9"',wood+'<path fill="#6e382a" opacity=".48" d="M0 0H300V196H0ZM37 9V58A118 109 0 0 0 263 58V9Z" fill-rule="evenodd"/><path fill="#173c50" d="M103 9h94v91h-94z"/><g stroke="#ffefce"').replace('#ffdb86','#142536').replace('#ff8650','#ff6019').replace('</svg>','<circle cx="'+x+'" cy="'+y+'" r="16" stroke="#151c28" stroke-width="2" fill="none"/><path d="M142 35h16" stroke="#ff693c" stroke-width="2"/></svg>')
-}
-function angle(r){
-const wide=r===shortlist[1];
-let svg=court(r).replace('viewBox="0 0 300 196"',wide?'viewBox="0 0 300 196"':'viewBox="0 0 100 65.33"').replace(/aria-label="[^"]*"/, 'aria-label="'+(wide?'Wide view. The defender moves from the lane toward the shooter in the left corner.':'Tight view. The defender is a step away from the shooter at release. The start of the run is outside the frame.')+'"');
-const dot=(x,y,c)=>'<circle cx="'+x+'" cy="'+y+'" r="7" fill="'+c+'" stroke="#081722" stroke-width="2"/>';
-return svg.replace('</svg>','<path d="'+(wide?'M142 89Q102 54 49 48':'M132 84Q93 45 54 34')+'" stroke="#122335" stroke-width="4" fill="none"/><path d="'+(wide?'M142 89Q102 54 49 48':'M132 84Q93 45 54 34')+'" stroke="#83e9ff" stroke-width="2" fill="none"/>'+dot(wide?49:54,wide?48:34,'#75e6ff')+(wide?dot(175,122,'#75e6ff')+dot(225,72,'#75e6ff')+dot(189,142,'#ff6019')+dot(241,51,'#ff6019'):'')+'</svg>')
-}
-function guide(n,focus=true){
-if(n===1&&!currentPlay)currentPlay=shortlist[0];
-gs.replaceChildren();
-const deck=$('#guided');deck.dataset.mode=n;
-$('#opStatus').textContent=['12 EVENTS','02 MATCHES',currentPlay?'01 SELECTED':'02 HELD'][n-1];
-const top=mk('div',gs,'');top.className='dlSteps';
-['Search','Compare','Confirm'].forEach((v,i)=>{let a=mk('div',top,(i+1<n?'✓ ':'0'+(i+1)+'  ')+v);if(i+1===n)a.setAttribute('aria-current','step')});
-const request=mk('div',gs,'');request.className='dlQuery';
-request.innerHTML='<div><small>PRODUCER REQUEST</small>Show the pressure on a <b>Tide</b> miss near the <b>left corner</b> in the last five minutes.</div>';
-function action(txt,go,parent,cls='gmain'){let b=mk('button',parent,txt);b.className=cls;b.onclick=()=>guide(go)}
-if(n===1)action('✦ Find matching shots',2,request);
-else action('← All events',1,request,'dback');
-const tags=mk('div',gs,'');tags.className='dlTags';tags.innerHTML='<b>✦ Simulated AI</b><span>Tide</span><span>Missed</span><span>Q4</span><span>≤ 05:00</span><em>'+(n===3?(currentPlay?'Operator pick':'Pending review'):'Operator review · Camera angle')+'</em>';
-if(n===1){
-const desk=mk('div',gs,'');desk.className='dlDesk';
-const logbox=mk('div',desk,'');const toolbar=mk('div',logbox,'');toolbar.className='dlTools';mk('strong',toolbar,'Game log · 12');let sort=mk('button',toolbar,'');const log=mk('div',logbox,'');log.className='opLog';
-const monitor=mk('div',desk,'');monitor.className='dlMonitor';
-function select(r){
-currentPlay=r;
-Array.from(log.querySelectorAll('button')).forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===idx(r)));
-monitor.innerHTML='<div class="dlTools"><strong>Shot preview</strong><code>EVT '+idx(r)+'</code></div>'+court(r)+'<div class="dlRead"><b>'+choices[1][r[2]]+' · '+choices[0][r[3]]+'</b><code>Q'+r[0]+' &nbsp; '+r[1]+'</code></div>';
-}
-function fill(){
-sort.textContent=rev?'Latest first ↓':'Earliest first ↑';
-log.innerHTML='<div><b>ID</b><b>Period</b><b>Clock</b><b>Team</b><b>Shot</b></div>';
-(rev?data.slice().reverse():data).forEach(r=>{
-const row=mk('button',log,'');row.dataset.id=idx(r);
-row.innerHTML='<span>'+idx(r)+'</span><span>Q'+r[0]+'</span><b>'+r[1]+'</b><span class="team'+r[2]+'">'+choices[1][r[2]]+'</span><span>'+choices[0][r[3]]+'</span>';
-row.onclick=()=>select(r);row.onfocus=()=>select(r);
-row.onkeydown=e=>{if(['ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();const other=e.key==='ArrowDown'?row.nextElementSibling:row.previousElementSibling;if(other?.tagName==='BUTTON')other.focus()}}
-});select(currentPlay);log.scrollTop=Math.max(0,log.querySelector('[aria-pressed=true]').offsetTop-95)
-}
-sort.onclick=()=>{rev=!rev;fill();let b=log.querySelector('[aria-pressed=true]');log.scrollTop=Math.max(0,b.offsetTop-95)};fill();
-mk('div',gs,'Select a row to preview a play, or use “Find matching shots” to narrow the list.').className='dlHelp'
-}else if(n===2){
-const review=mk('div',gs,'');review.className='dlExplain';review.innerHTML='<b>Two matches · No ranking</b><br>The simulated AI only reads the game log. Both shots came from near the left corner. Compare the camera views to decide how to show the defensive pressure.<br><small>Orange = offense · Blue = defense · Blue line = defender’s path</small>';
-const grid=mk('div',gs,'');grid.className='ggrid';
-shortlist.forEach((r,i)=>{
-let b=mk('button',grid,'');let ab=i?'B':'A';
-b.innerHTML='<b><em>VIEW '+ab+' / EVT '+idx(r)+'</em> Q4 '+r[1]+'</b>'+angle(r)+'<div class="angleText"><strong>'+(i?'Wide · Team movement':'Tight · At the release')+'</strong>'+(i?'See the defender leave the lane. The shooter is smaller.':'See the gap at the shot. The start of the run is off screen.')+'</div><span>Choose '+ab+' →</span>';
-b.onclick=()=>{currentPlay=r;guide(3)}
-});
-let hold=mk('button',gs,'Hold both for producer review');hold.className='gback';hold.onclick=()=>{currentPlay=null;guide(3)};
-}else{
-const win=mk('div',gs,'');win.className='gwin';
-if(currentPlay){
-const wide=currentPlay===shortlist[1];
-win.innerHTML=angle(currentPlay)+'<div><b>✓ Your pick · '+(wide?'Wide view':'Tight view')+'</b><strong>EVT '+idx(currentPlay)+' · Tide</strong><div>Fourth quarter · '+currentPlay[1]+' remaining</div><p>'+(wide?'Your recap shows how the defender moved across the court to challenge the shot.':'Your recap shows how little room the shooter had when the ball left their hands.')+'</p></div>';
-}else{
-win.innerHTML='<div class="held">'+shortlist.map(angle).join('')+'</div><div><b>On hold · No shot selected</b><strong>EVT 10 + EVT 11</strong><p>Ask the producer which matters more, the gap at the release or the defensive rotation. Both options stay here for review.</p></div>';
-}
-action('Start again',1,gs);action('Compare again',2,gs,'gback')
-}
-if(focus){gs.focus({preventScroll:true});deck.scrollIntoView({block:'start'})}
-}
-guide(1,false);
-search()
+const pl=document.querySelector('#playlens'), frame=document.querySelector('#plWorkspace'), host=pl.closest('dialog')
+function loadLens(){if(host.open&&!pl.hidden&&!frame.hasAttribute('src'))frame.src='playlens/'}
+const observer=new MutationObserver(loadLens)
+for(const el of [pl,host])observer.observe(el,{attributes:true,attributeFilter:['open','hidden']})
+loadLens()
+window.addEventListener('message',e=>{if(e.origin===location.origin&&e.source===frame.contentWindow&&e.data==='playlens-close'&&host.open)host.close()})
 })();
 </script></body></html>
-
 <!-- Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
